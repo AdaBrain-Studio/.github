@@ -3,8 +3,8 @@
 </p>
 
 <p align="center">
-  <a href="https://adabrain.com"><img src="https://img.shields.io/badge/Website-adabrain.com-F97316?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
-  <a href="mailto:hello@adabrain.com"><img src="https://img.shields.io/badge/Email-hello@adabrain.com-F97316?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="https://adabrain.studio"><img src="https://img.shields.io/badge/Website-adabrain.studio-F97316?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
+  <a href="mailto:contact@adabrain.studio"><img src="https://img.shields.io/badge/Email-contact@adabrain.studio-F97316?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 </p>
 
 ---
@@ -13,7 +13,7 @@
 
 **AdaBrain Studio** is a professional game development studio crafting immersive digital experiences. From real-time multiplayer systems to enterprise software solutions, we bridge the gap between creative vision and technical excellence.
 
-> *"We don't just build games — we build worlds."*
+> *"We don't just build games - we build worlds."*
 
 ---
 
@@ -21,7 +21,7 @@
 
 | Domain | Focus |
 |--------|-------|
-| 🕹️ **Game Development** | Unity, Godot, WebGL clients & multiplayer systems |
+| 🕹️ **Game Development** | Godot, Unity, WebGL clients & multiplayer systems |
 | 🎨 **Game Art & Design** | 2D/3D art, animation, UI/UX for games |
 | 🌐 **Web & App Development** | React, TypeScript, modern web applications |
 | 🏢 **Enterprise Software** | Warehouse management, business tools & automation |
@@ -32,8 +32,8 @@
 ## 🛠️ Tech Stack
 
 <p align="left">
-  <img src="https://img.shields.io/badge/Unity-100000?style=flat-square&logo=unity&logoColor=white" />
   <img src="https://img.shields.io/badge/Godot-478CBF?style=flat-square&logo=godot-engine&logoColor=white" />
+  <img src="https://img.shields.io/badge/Unity-100000?style=flat-square&logo=unity&logoColor=white" />
   <img src="https://img.shields.io/badge/WebGL-990000?style=flat-square&logo=webgl&logoColor=white" />
   <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
   <img src="https://img.shields.io/badge/TypeScript-007ACC?style=flat-square&logo=typescript&logoColor=white" />
@@ -50,13 +50,13 @@
 
 ## 🚀 Featured Projects
 
-### 🌟 [roBrowser — Ragnarok Online WebGL Client](https://github.com/AdaBrain-Studio/roBrowser)
+### 🌟 Ragnarok Online WebGL Client
 A modern WebGL-based client for Ragnarok Online, rebuilt with Godot 4 and a Go-powered WebSocket proxy. Aims to bring classic MMORPG gameplay into the browser with high performance and modern architecture.
 
-### 🏢 [Warehouse Management System](https://github.com/AdaBrain-Studio/prototype_warehouse_project)
+### 🏢 Warehouse Management System
 A full-stack enterprise solution featuring intelligent inventory management, multi-unit product tracking, barcode integration, and an intuitive admin dashboard.
 
-### 🌐 [AdaBrain Studio Website](https://github.com/AdaBrain-Studio/adabrain-studio-website)
+### 🌐 AdaBrain Studio Website
 Our official showcase portal — built with React, TypeScript, and Tailwind CSS — featuring our portfolio, services, and team.
 
 ---
